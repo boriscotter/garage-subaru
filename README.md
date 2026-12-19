@@ -1,24 +1,31 @@
-# Site vitrine — Garage Martin (exemple Subaru / multi-marques)
+# Site vitrine — Garage Tâche SA (agence Subaru, Châtel-Saint-Denis)
 
-Site vitrine statique (HTML/CSS/JavaScript, sans installation ni compilation) pour un petit
-garage automobile : présentation, services, voitures d'occasion et contact.
-
-**Tout le contenu actuel est fictif** (nom, coordonnées, horaires, chiffres, annonces) :
-il est là pour servir d'exemple et doit être remplacé par les informations réelles du garage.
+Site vitrine statique (HTML/CSS/JavaScript, sans installation ni compilation) pour le
+Garage Tâche SA : présentation, services, voitures neuves Subaru, voitures d'occasion
+et contact.
 
 ## Voir le site
 
 Ouvrez simplement `index.html` dans un navigateur (double-clic suffit, aucune installation).
+Le site est aussi publié via GitHub Pages sur la branche `main`.
 
-Pour le mettre en ligne, déposez les fichiers chez n'importe quel hébergeur statique :
-GitHub Pages (gratif dans les paramètres du dépôt), Netlify, OVH, etc.
+## Contenus réels et contenus à compléter
+
+Intégrés : nom du garage, adresse (Rte de Montreux 147, 1618 Châtel-Saint-Denis), présentation,
+services, présentation de la gamme neuve.
+
+**Reste à compléter** (repérés par « À compléter » dans `index.html`) :
+
+- horaires du samedi et du dimanche, le cas échéant
+- annonces réelles dans `data/voitures.js` (les 6 annonces actuelles sont des exemples)
+- tarifs et liste complète des modèles neufs (section Voitures neuves)
 
 ## Personnaliser
 
 | Quoi | Où |
 | --- | --- |
-| Nom du garage, textes de présentation, services | `index.html` |
-| Coordonnées, horaires, e-mail, téléphone | `index.html`, section `Contact` |
+| Textes de présentation, services, modèles neufs | `index.html` |
+| Coordonnées, horaires | `index.html`, section `Contact` |
 | Couleurs, polices, mise en page | `assets/style.css` (variables en haut du fichier) |
 | **Annonces de voitures d'occasion** | **`data/voitures.js`** |
 
