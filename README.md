@@ -1,4 +1,4 @@
-# Site vitrine — Garage Tâche SA (agence Subaru, Châtel-St-Denis)
+# Site vitrine — Garage Tâche SA (agence Subaru, Châtel-Saint-Denis)
 
 Site vitrine statique (HTML/CSS/JavaScript, sans installation ni compilation) pour le
 Garage Tâche SA : présentation, services, voitures neuves Subaru, voitures d'occasion
@@ -11,12 +11,11 @@ Le site est aussi publié via GitHub Pages sur la branche `main`.
 
 ## Contenus réels et contenus à compléter
 
-Intégrés : nom du garage, adresse (Rte de Montreux 147, 1618 Châtel-St-Denis), présentation,
+Intégrés : nom du garage, adresse (Rte de Montreux 147, 1618 Châtel-Saint-Denis), présentation,
 services, présentation de la gamme neuve.
 
 **Reste à compléter** (repérés par « À compléter » dans `index.html`) :
 
-- e-mail du garage (section Contact)
 - horaires du samedi et du dimanche, le cas échéant
 - annonces réelles dans `data/voitures.js` (les 6 annonces actuelles sont des exemples)
 - tarifs et liste complète des modèles neufs (section Voitures neuves)
