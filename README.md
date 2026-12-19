@@ -16,8 +16,8 @@ services, présentation de la gamme neuve.
 
 **Reste à compléter** (repérés par « À compléter » dans `index.html`) :
 
-- téléphone et e-mail du garage (section Contact)
-- horaires du showroom et de l'atelier
+- e-mail du garage (section Contact)
+- horaires du samedi et du dimanche, le cas échéant
 - annonces réelles dans `data/voitures.js` (les 6 annonces actuelles sont des exemples)
 - tarifs et liste complète des modèles neufs (section Voitures neuves)
 
