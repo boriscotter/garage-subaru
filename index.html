@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garage Martin — Spécialiste Subaru & réparation toutes marques</title>
+  <meta name="description" content="Garage Martin : entretien, réparation et diagnostic toutes marques, spécialiste Subaru. Découvrez nos voitures d'occasion.">
+  <!--
+    NOTE : les coordonnées, horaires et chiffres de ce site sont FICTIFS.
+    Remplacez-les par les vraies informations du garage (voir README.md).
+  -->
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="conteneur header-inner">
+      <a class="logo" href="#accueil">Garage <span>Martin</span></a>
+      <nav class="nav">
+        <a href="#presentation">Présentation</a>
+        <a href="#services">Services</a>
+        <a href="#occasions">Occasions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero">
+      <div class="conteneur hero-inner">
+        <p class="hero-surtitre">Entretien • Réparation • Occasions</p>
+        <h1>Votre spécialiste <span class="accent">Subaru</span>,<br>et toutes les autres marques.</h1>
+        <p class="hero-texte">
+          Petit garage à taille humaine, nous prenons soin de votre voiture comme de la nôtre :
+          diagnostic honnête, devis clair et travail soigné.
+        </p>
+        <div class="hero-actions">
+          <a class="bouton bouton-principal" href="#occasions">Voir nos occasions</a>
+          <a class="bouton bouton-secondaire" href="#contact">Nous contacter</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="presentation" class="section">
+      <div class="conteneur">
+        <h2>Présentation du garage</h2>
+        <div class="presentation-grid">
+          <div>
+            <p>
+              <!-- Texte fictif : à adapter avec l'histoire réelle du garage. -->
+              Installé depuis plus de 15 ans au cœur de la ville, le Garage Martin est un garage
+              indépendant qui répare toutes les marques de voitures, avec une affinité
+              particulière pour <strong>Subaru</strong> : moteur Boxer, transmission intégrale
+              symétrique, nous connaissons ces mécaniques par cœur.
+            </p>
+            <p>
+              Que ce soit pour une révision, une panne électrique, un embrayage ou simplement
+              un conseil avant achat, vous parlez directement au mécanicien qui s'occupe de
+              votre véhicule. Pas de plateforme, pas d'intermédiaire.
+            </p>
+          </div>
+          <ul class="chiffres">
+            <li><strong>15+</strong><span>années d'expérience</span></li>
+            <li><strong>4,8/5</strong><span>satisfaction client</span></li>
+            <li><strong>Toutes</strong><span>marques acceptées</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section-alt">
+      <div class="conteneur">
+        <h2>Nos services</h2>
+        <div class="cartes-services">
+          <article class="carte-service">
+            <h3>Spécialiste Subaru</h3>
+            <p>Entretien et réparation des moteurs Boxer et transmissions intégrales : Impreza, Forester, Outback, XV, Legacy…</p>
+          </article>
+          <article class="carte-service">
+            <h3>Entretien toutes marques</h3>
+            <p>Révisions, vidanges, filtres, distribution : nous entretenons votre véhicule selon les préconisations constructeur.</p>
+          </article>
+          <article class="carte-service">
+            <h3>Diagnostic & panne</h3>
+            <p>Valise de diagnostic multi-marques, recherche de pannes électriques et mécaniques, devis avant intervention.</p>
+          </article>
+          <article class="carte-service">
+            <h3>Freinage & pneus</h3>
+            <p>Plaquettes, disques, étriers, montage et équilibrage de pneus, géométrie et parallélisme.</p>
+          </article>
+          <article class="carte-service">
+            <h3>Pré-achat occasion</h3>
+            <p>Vous achetez une voiture d'occasion ailleurs ? Nous l'inspectons avant que vous ne signiez.</p>
+          </article>
+          <article class="carte-service">
+            <h3>Vente d'occasion</h3>
+            <p>Une sélection de véhicules révisés et garantis, visibles dans notre espace occasions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="occasions" class="section">
+      <div class="conteneur">
+        <h2>Nos voitures d'occasion</h2>
+        <p class="section-intro">
+          Chaque véhicule est révisé dans nos ateliers avant la mise en vente.
+          <!-- Les annonces ci-dessous sont des EXEMPLES : modifiez le fichier data/voitures.js -->
+        </p>
+        <div id="liste-voitures" class="grille-voitures"></div>
+        <noscript>
+          <p>Activez JavaScript pour afficher les annonces, ou consultez le fichier data/voitures.js.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="conteneur">
+        <h2>Contact & horaires</h2>
+        <div class="contact-grid">
+          <div class="carte-contact">
+            <h3>Nous trouver</h3>
+            <!-- COORDONNÉES FICTIVES : à remplacer. -->
+            <p>Garage Martin<br>12 route de l'Exemple<br>00000 VilleExemple</p>
+            <p>Téléphone : <a href="tel:+33123456789">01 23 45 67 89</a><br>
+            E-mail : <a href="mailto:contact@garage-exemple.fr">contact@garage-exemple.fr</a></p>
+          </div>
+          <div class="carte-contact">
+            <h3>Horaires (fictifs)</h3>
+            <table class="horaires">
+              <tr><td>Lundi – Vendredi</td><td>8h30 – 12h00 / 14h00 – 18h30</td></tr>
+              <tr><td>Samedi</td><td>9h00 – 12h00</td></tr>
+              <tr><td>Dimanche</td><td>Fermé</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="conteneur">
+      <p>© Garage Martin — Site de démonstration : coordonnées et annonces fictives, à remplacer (voir README.md).</p>
+    </div>
+  </footer>
+
+  <script src="data/voitures.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>

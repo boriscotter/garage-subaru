@@ -1,0 +1,278 @@
+:root {
+  --fond: #0c1117;
+  --fond-alt: #121a23;
+  --carte: #182230;
+  --bordure: #263446;
+  --texte: #e8edf3;
+  --texte-discret: #9fb0c2;
+  --accent: #0b84d6;
+  --accent-clair: #4fb3f0;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  line-height: 1.6;
+}
+
+.conteneur {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a { color: var(--accent-clair); }
+
+/* ---------- En-tête ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(12, 17, 23, 0.95);
+  border-bottom: 1px solid var(--bordure);
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--texte);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.logo span { color: var(--accent-clair); }
+
+.nav { display: flex; gap: 22px; flex-wrap: wrap; }
+
+.nav a {
+  color: var(--texte-discret);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav a:hover { color: var(--accent-clair); }
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 90px 0;
+  background:
+    linear-gradient(135deg, rgba(11, 132, 214, 0.25), transparent 60%),
+    repeating-linear-gradient(45deg, transparent 0 22px, rgba(255, 255, 255, 0.015) 22px 24px),
+    var(--fond-alt);
+  border-bottom: 1px solid var(--bordure);
+}
+
+.hero-surtitre {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: var(--accent-clair);
+  font-size: 0.8rem;
+  margin: 0 0 12px;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.accent { color: var(--accent-clair); }
+
+.hero-texte {
+  max-width: 600px;
+  color: var(--texte-discret);
+}
+
+.hero-actions { display: flex; gap: 14px; margin-top: 28px; flex-wrap: wrap; }
+
+.bouton {
+  display: inline-block;
+  padding: 12px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bouton-principal { background: var(--accent); color: #fff; }
+.bouton-principal:hover { background: var(--accent-clair); }
+
+.bouton-secondaire {
+  border: 1px solid var(--bordure);
+  color: var(--texte);
+}
+
+.bouton-secondaire:hover { border-color: var(--accent-clair); }
+
+/* ---------- Sections ---------- */
+.section { padding: 64px 0; }
+.section-alt { background: var(--fond-alt); }
+
+.section h2 {
+  font-size: 1.8rem;
+  margin: 0 0 24px;
+  padding-left: 14px;
+  border-left: 4px solid var(--accent);
+}
+
+.section-intro { color: var(--texte-discret); margin-top: -12px; }
+
+.presentation-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.chiffres {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.chiffres li {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.chiffres strong { font-size: 1.5rem; color: var(--accent-clair); }
+.chiffres span { color: var(--texte-discret); font-size: 0.9rem; }
+
+/* ---------- Services ---------- */
+.cartes-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.carte-service {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 22px;
+}
+
+.carte-service h3 { margin: 0 0 10px; color: var(--accent-clair); }
+.carte-service p { margin: 0; color: var(--texte-discret); font-size: 0.95rem; }
+
+/* ---------- Occasions ---------- */
+.grille-voitures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.carte-voiture {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.carte-voiture .visuel {
+  height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent), #0a3d62);
+  padding: 12px;
+}
+
+.carte-voiture .visuel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carte-voiture .corps { padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+
+.carte-voiture h3 { margin: 0; font-size: 1.15rem; }
+.carte-voiture .version { color: var(--texte-discret); font-size: 0.9rem; margin: 0; }
+
+.carte-voiture .specs {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0;
+  margin: 0;
+}
+
+.carte-voiture .specs li {
+  background: var(--fond);
+  border: 1px solid var(--bordure);
+  border-radius: 20px;
+  padding: 3px 12px;
+  font-size: 0.8rem;
+  color: var(--texte-discret);
+}
+
+.carte-voiture .description { font-size: 0.9rem; color: var(--texte-discret); margin: 0; flex: 1; }
+
+.carte-voiture .prix {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--accent-clair);
+  margin: 0;
+}
+
+/* ---------- Contact ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.carte-contact {
+  background: var(--carte);
+  border: 1px solid var(--bordure);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.carte-contact h3 { margin-top: 0; color: var(--accent-clair); }
+
+.horaires { width: 100%; border-collapse: collapse; }
+.horaires td { padding: 8px 0; border-bottom: 1px solid var(--bordure); }
+.horaires td:last-child { text-align: right; color: var(--texte-discret); }
+
+/* ---------- Pied de page ---------- */
+.site-footer {
+  border-top: 1px solid var(--bordure);
+  padding: 24px 0;
+  color: var(--texte-discret);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+@media (max-width: 720px) {
+  .hero h1 { font-size: 1.9rem; }
+  .presentation-grid { grid-template-columns: 1fr; }
+}
