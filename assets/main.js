@@ -15,9 +15,11 @@ function creerCarteVoiture(voiture) {
   const visuel = document.createElement("div");
   visuel.className = "visuel";
   if (voiture.image) {
+    visuel.classList.add("avec-image");
     const img = document.createElement("img");
     img.src = voiture.image;
     img.alt = voiture.marque + " " + voiture.modele;
+    img.loading = "lazy";
     visuel.appendChild(img);
   } else {
     visuel.textContent = voiture.marque + " " + voiture.modele;
