@@ -34,14 +34,17 @@ services, présentation de la gamme neuve.
 Ouvrez `data/voitures.js` avec un éditeur de texte. Chaque annonce est un bloc entre `{ }` :
 copiez un bloc, changez les valeurs entre guillemets (et les nombres pour l'année, le
 kilométrage et le prix), en gardant les virgules. Les commentaires en haut du fichier
-détaillent chaque champ. Pour ajouter une photo, déposez-la dans un dossier `photos/` et
-renseignez le champ `image`.
+détaillent chaque champ. Pour ajouter une photo, déposez-la dans `assets/images/voitures/`
+et renseignez le champ `image` avec son chemin. Les photos actuelles sont des illustrations
+libres de droits ; leurs auteurs et licences sont détaillés dans `credits.html`.
 
 ## Structure
 
 ```
 index.html          Page unique du site
+credits.html        Auteurs et licences des photographies
 assets/style.css    Feuille de style (thème sombre, touches bleues)
 assets/main.js      Affichage dynamique des annonces
+assets/images/      Illustrations des services et photos des voitures
 data/voitures.js    Liste des voitures d'occasion (fichier à éditer)
 ```
